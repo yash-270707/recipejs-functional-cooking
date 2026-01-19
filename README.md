@@ -1,2 +1,2 @@
 # recipejs-functional-cooking
-this project contain 4 part 
+A functional programming approach to a recipe companion app
